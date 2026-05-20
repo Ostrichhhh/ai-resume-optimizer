@@ -75,7 +75,7 @@ col_img, col_title = st.columns([1, 10])
 with col_img:
     st.markdown("<h1 style='text-align: center; font-size: 65px; margin-top: 0px;'>👲</h1>", unsafe_allow_html=True) 
 with col_title:
-    st.title("小简子为主子掌眼呈文啦！")
+    st.title("小简子替主子掌眼呈文啦！")
     st.markdown("奴才小简子给主子请安。主子只需递上呈文，交代想去的当差去处，奴才定当为您悉心琢磨、斟酌字句。")
 
 st.markdown("---")
